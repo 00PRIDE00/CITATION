@@ -1,0 +1,68 @@
+body{
+    background:linear-gradient(135deg,black,white);
+    display: flex;
+    height: 100vh;
+    
+    
+   
+}
+#box{
+   
+    height: 250px;
+    width: 500px;
+    margin: auto;
+    border-radius: 50px;
+    background-color: whitesmoke;
+    transition: 0.2s;
+    padding-left: 50px;
+    padding-right:50px ;
+    word-wrap: break-word;
+    box-sizing: border-box;
+    font-size: larger;
+    font-weight: bolder;
+    background-color: transparent;
+    
+
+}
+#id_button
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button{
+    
+    padding: 20px;
+    border-radius: 35px;
+    transition: 0.5s;
+    cursor: pointer;
+    border: none;
+    background-color: cadetblue;
+    margin-top: 170px;
+    
+    
+    
+}
+#box:hover
+{
+     width: 510px;
+     height: 260px;
+}
+button:hover{
+    background-color: gray;
+}
+button:active
+{
+    
+    background-color:rgba(128, 128, 128, 0.23);
+
+}
+/* Gestion des citations*/
+#box p
+{
+    text-align: center;
+    margin-top: -175px;    
+    
+}
+
